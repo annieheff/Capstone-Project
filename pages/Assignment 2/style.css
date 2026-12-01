@@ -1,0 +1,51 @@
+p {
+  font-family:"DM Sans", sans-serif;
+}
+
+body{
+    font-family:"DM Sans", sans-serif;
+}
+
+#page {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 26px;
+}
+
+img {
+    float: left;
+    margin-right: 26px;
+    height: 612px;
+}
+
+video {
+  object-fit: cover;
+  border: 5px solid #3D68B2;
+  margin: 0 auto;
+  display: block;
+  box-shadow: 2px 3px 6px dimgray;
+}
+
+.andika-regular {
+  font-family: "Andika", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.andika-bold {
+  font-family: "Andika", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.andika-regular-italic {
+  font-family: "Andika", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.andika-bold-italic {
+  font-family: "Andika", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}

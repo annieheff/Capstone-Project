@@ -1,0 +1,74 @@
+
+.wide {
+    background: #dd0b0b;
+    grid-column: span 2;
+    min-height: 0;
+}
+
+.long {
+    background: #f0d20c;
+    min-height: 0;
+}
+
+#HeaderLogo{
+    width: 800px;
+}
+
+#item4 {
+    background: #FBAF5F;
+    grid-column: span 2;
+    min-height: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#301934
+    
+}
+
+#frame {
+    background: #3D68B2;
+    height: 700px;
+    width: 700px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+
+}
+
+#photos {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2.125fr 1fr;
+    gap: 5px;
+    height: 700px;
+    width: 700px;
+}
+
+img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+h1{
+    text-align: center;
+    font-family: "Modak", system-ui;
+    font-weight: 100;
+    font-size: 80px;
+    color: #3D68B2;
+}
+
+#DogOfTheMonthTitle{
+    font-family:"DM Sans", sans-serif;
+    color: #3D68B2;
+    font-weight: 550;
+    margin: 20px 0px;
+}
+
+#DogOfTheMonthContent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

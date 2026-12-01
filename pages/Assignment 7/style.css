@@ -1,0 +1,109 @@
+body {
+    background: #FBAF5F;    
+    margin: 0;
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "DM Sans", sans-serif;
+    color: #3e68b2;
+}
+
+#frame {
+    background: #fff;
+    height: 850px;
+    width: 700px;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 20px;
+
+}
+
+h1{
+    text-align: center;
+    font-weight: 400;
+    font-size: 60px;
+    margin-top: 20px;
+    margin-bottom: 110px;
+}
+
+.names{
+    width: 300px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+#name{
+    display: flex;
+    justify-content: center;
+}
+
+#first{
+    margin-right: 10px;
+}
+
+.SingleField{
+    width: 610px;
+    height: 100px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+#single{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#checkbox{
+    width: 610px;
+    height: 80px;
+    margin-top: 10px;
+}
+
+#next{
+    width: 400px;
+    height: 100px;
+    margin-top: 10px;
+}
+
+label{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+#next{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#InputButton{
+    font-size: 20px;
+    font-family: "LINE Seed JP", sans-serif;
+    border-radius: 20px;
+    padding: 10px 40px;
+    background-color: #fff;
+    border-style: solid;
+}
+
+.chunkyBox {
+    padding: 10px 5px;
+    border-radius: 7px;
+    border-style: solid;
+}
+
+.NavLink{
+    padding-left: 40px;
+    padding-right: 40px;
+    color: #3e68b2;
+    text-decoration: none;
+    font-weight: 420;
+}
+
+#LogInTitle{
+    margin-top: 40px;
+}

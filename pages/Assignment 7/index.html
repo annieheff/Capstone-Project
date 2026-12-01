@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <div id="frame">
+            <div id="LogInTitle">
+                <nav>
+                    <a class="NavLink" href="/">← Back home</a>
+                </nav>
+                <h1>
+                    Create an account 
+                </h1>
+            </div>
+            <form>
+                <div id="name">
+                    <div id="first" class="names">
+                        <label for="firstname">Last Name</label>
+                        <input type="text" class="chunkyBox" name="firstname" placeholder="Enter your first name" required>
+                    </div>
+                    
+                    <div id="last" class="names">
+                        <label for="lastname">Last Name</label>
+                        <input type="text" class="chunkyBox" name="lastname" placeholder="Enter your last name" required>
+                    </div>
+                </div>
+                
+                <div id="single">
+
+                    <div id="username" class="SingleField">
+                        <label for="username">Username</label>
+                        <input type="text" class="chunkyBox" name="username" placeholder="Enter your username" required>
+                    </div>
+
+                    <div id="pasword" class="SingleField">
+                        <label for="pasword">Pasword</label>
+                        <input type="text" class="chunkyBox" name="pasword" placeholder="Enter your pasword" required>
+                    </div>
+
+                    <div id="reenter" class="SingleField">
+                        <label for="reenter">Re-enter Your Pasword</label>
+                        <input type="text" class="chunkyBox" name="reenter" placeholder="Enter your pasword" required>
+                    </div>
+
+                    <div id="checkbox">
+                        <input type="checkbox" id="checkboxLable" name="checkboxImput" value="terms" checked>
+                        <label for="terms">I agree to the terms and conditions</label>
+                    </div>
+                    
+                    <div id="next">
+                          <input type="submit" value="Submit Form" id="InputButton">
+                    </div>
+                </div>
+            </form>
+        
+        </div>
+    </body>
+</html>
